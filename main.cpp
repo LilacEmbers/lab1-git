@@ -8,6 +8,8 @@ using namespace std;
 double equilateralArea(double a) { return (sqrt(3.0) / 4.0) * a * a; }
 // Периметр равностороннего треугольника со стороной a
 double equilateralPerimeter(double a) { return (3 * a); }
+// Высота равностороннего треугольника со стороной a
+double equilateralHeight(double a) { return (a * sqrt(3.0) / 2.0); }
 // ===== Главная функция: меню =====
 int main() {
   int choice;
@@ -16,6 +18,7 @@ int main() {
     cout << "\n=== Вариант 6: расчёты для равностороннего треугольника ===\n";
     cout << "1. Площадь\n";
     cout << "2. Периметр\n";
+    cout << "3. Высота\n";
     cout << "0. Выход\n";
     cout << "Выберите пункт: ";
     cin >> choice;
@@ -29,6 +32,11 @@ int main() {
       cout << "Введите сторону: ";
       cin >> a;
       cout << "Периметр = " << equilateralPerimeter(a) << "\n";
+      break;
+    case 3:
+      cout << "Введите сторону: ";
+      cin >> a;
+      cout << "Высота = " << equilateralHeight(a) << "\n";
       break;
     case 0:
       cout << "Работа завершена.\n";
