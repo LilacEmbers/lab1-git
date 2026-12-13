@@ -3,6 +3,7 @@
 #include <cmath>
 #include <iostream>
 using namespace std;
+
 // ===== Расчётные функции варианта =====
 // Площадь равностороннего треугольника со стороной a
 double equilateralArea(double a) { return (sqrt(3.0) / 4.0) * a * a; }
