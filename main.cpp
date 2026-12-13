@@ -42,7 +42,7 @@ int main() {
       cout << "Работа завершена.\n";
       break;
     default:
-      cout << "Такого пункта нет.\n";
+      cout << "Выбран несуществующий пункт.\n";
     }
   } while (choice != 0);
   return 0;
